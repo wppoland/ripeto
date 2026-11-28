@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.1.6
+Stable tag: 1.1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ Adds an "Order again" button to past WooCommerce orders. One click re-adds the s
 
 Ripeto adds an **"Order again"** button to each past order in WooCommerce **My Account > Orders**. When a customer clicks it, every still-purchasable item from that order goes back into the cart, and they land on the cart page or the checkout, whichever you've chosen in the settings.
 
-Items that are gone (deleted, hidden, or out of stock) are left out, and the customer sees a notice naming what couldn't be added so there are no silent surprises in the cart.
+Items that are gone (deleted, unpublished or out of stock) are left out, and the customer sees a notice naming what couldn't be added so there are no silent surprises in the cart.
 
 What the plugin does:
 
@@ -113,6 +113,10 @@ Ripeto does not connect to any external services. It only re-adds items to the s
 Ripeto is fully translatable and ships the `ripeto.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.7 =
+* Fixed: on the settings screen the "After reordering" choices and the order status boxes sit one per line again; WordPress's own form styles had run them together.
+* Fixed: "Buy it again" now lines up with View and the other buttons in the My Account orders table.
 
 = 1.1.6 =
 * Fixed: reordering a variation whose size, colour or other option was set to "Any" now puts the item back in the cart with the option the customer chose. It used to be skipped as no longer available.
