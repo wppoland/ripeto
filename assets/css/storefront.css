@@ -30,7 +30,9 @@ a.button.reorder {
     padding-inline-start: calc(1em + var(--reorder-loop) + var(--reorder-loop-gap));
     border-color: var(--reorder-accent);
     color: var(--reorder-accent);
-    overflow: hidden;
+    /* clip, not hidden: overflow hidden moves an inline-block's baseline to its
+       bottom edge, which lifted the button above View in the orders table. */
+    overflow: clip;
     isolation: isolate;
 }
 
