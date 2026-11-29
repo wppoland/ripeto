@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.1.7
+Stable tag: 1.1.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -113,6 +113,9 @@ Ripeto does not connect to any external services. It only re-adds items to the s
 Ripeto is fully translatable and ships the `ripeto.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.8 =
+* PRO notice on the settings screen: cards corrected to what the PRO plugin does, and plainer wording.
 
 = 1.1.7 =
 * Fixed: on the settings screen the "After reordering" choices and the order status boxes sit one per line again; WordPress's own form styles had run them together.

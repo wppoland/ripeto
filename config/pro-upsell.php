@@ -22,7 +22,7 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Reward coupon', 'desc' => 'When a customer reorders, a coupon you choose is automatically applied to the cart, rewarding repeat purchases.'],
-            'pl' => ['title' => 'Kupon nagrody', 'desc' => 'Gdy klient zamawia ponownie, automatycznie stosowany jest wybrany kupon do koszyka, nagradzający powtórne zakupy.'],
+            'pl' => ['title' => 'Kupon nagrody', 'desc' => 'Gdy klient zamawia ponownie, wybrany przez Ciebie kupon sam trafia do koszyka jako nagroda za powtórny zakup.'],
         ],
         [
             'en' => ['title' => 'Resilient to bad codes', 'desc' => 'Invalid or expired codes are skipped silently, so the cart never breaks.'],
@@ -30,11 +30,11 @@ return [
         ],
         [
             'en' => ['title' => 'Reward settings', 'desc' => 'Configure the coupon under WooCommerce > Reorder > "Reorder reward (Pro)".'],
-            'pl' => ['title' => 'Ustawienia nagrody', 'desc' => 'Skonfiguruj kupon w WooCommerce > Reorder > „Nagroda za ponowne zamówienie (Pro)”.'],
+            'pl' => ['title' => 'Ustawienia nagrody', 'desc' => 'Skonfiguruj kupon w WooCommerce > Reorder, w sekcji "Reorder reward (Pro)".'],
         ],
         [
-            'en' => ['title' => 'Builds on the free plugin', 'desc' => 'Extends the free Ripeto service container; without it the add-on stays dormant.'],
-            'pl' => ['title' => 'Buduje na darmowej wtyczce', 'desc' => 'Rozszerza kontener usług darmowego Ripeto; bez niej pozostaje uśpiony.'],
+            'en' => ['title' => 'Builds on the free plugin', 'desc' => 'Runs on top of the free Ripeto plugin; without it the add-on stays inactive.'],
+            'pl' => ['title' => 'Rozszerza darmową wtyczkę', 'desc' => 'Działa na bazie darmowego Ripeto; bez niego dodatek się nie uruchamia.'],
         ],
     ],
 ];
