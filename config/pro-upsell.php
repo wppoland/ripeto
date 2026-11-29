@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Ripeto reward coupon. Feature-complete PRO.',
-        'pl' => 'Kupon nagrody za ponowne zamówienie. Kompletna wersja PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Reward coupon', 'desc' => 'When a customer reorders, a coupon you choose is automatically applied to the cart, rewarding repeat purchases.'],
