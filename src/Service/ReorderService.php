@@ -136,7 +136,8 @@ final class ReorderService implements HasHooks
             $product     = $item->get_product();
             $name        = $product instanceof \WC_Product ? $product->get_name() : $item->get_name();
 
-            if (! $product instanceof \WC_Product || ! $product->is_purchasable() || ! $product->is_in_stock()) {
+            if (! $product instanceof \WC_Product || ! $product->is_purchasable() || ! $product->is_in_stock()
+                || 'hidden' === $product->get_catalog_visibility()) {
                 $skipped[] = $name;
                 continue;
             }
