@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Reorder - Quick Reorder for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ripeto\n"
-"POT-Creation-Date: 2026-10-05T11:15:20+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:16+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:23:56+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -263,6 +263,12 @@ msgstr "Estos elementos ya no están disponibles y se omitieron: %s"
 #: src/Service/ReorderService.php:214
 msgid "There was nothing from that order to add to the cart."
 msgstr "No había nada de ese pedido para añadir al carrito."
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:373
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Próximamente"
