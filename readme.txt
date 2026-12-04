@@ -112,6 +112,12 @@ Ripeto does not connect to any external services. It only re-adds items to the s
 
 Ripeto is fully translatable and ships the `ripeto.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Ripeto stores its settings in your WordPress database and adds the items of a customer's own past order back to their WooCommerce cart; it stores no customer data of its own, sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/ripeto/privacy/](https://plogins.com/ripeto/privacy/)
+
 == Changelog ==
 
 = 1.1.10 =

@@ -36,6 +36,7 @@ final class Settings implements HasHooks
     {
         add_action('admin_menu', [$this, 'addMenuPage']);
         add_action('admin_init', [$this, 'registerSettings']);
+        add_action('admin_init', [$this, 'addPrivacyPolicyContent']);
         add_filter(
             'plugin_action_links_' . plugin_basename(\Reorder\PLUGIN_FILE),
             [$this, 'addSettingsLink'],
@@ -354,5 +355,24 @@ final class Settings implements HasHooks
             'statuses'    => $statuses,
             'redirect'    => $redirect,
         ];
+    }
+
+    /**
+     * Adds a pointer to the plugin's privacy notice to the Privacy Policy guide.
+     */
+    public function addPrivacyPolicyContent(): void
+    {
+        if (! function_exists('wp_add_privacy_policy_content')) {
+            return;
+        }
+
+        wp_add_privacy_policy_content(
+            'Ripeto - One-Click Reorder for WooCommerce',
+            wp_kses_post(wpautop(sprintf(
+                /* translators: %s: link to the privacy notice */
+                __('What this plugin stores and sends is described at %s.', 'ripeto'),
+                '<a href="https://plogins.com/ripeto/privacy/">plogins.com/ripeto/privacy/</a>',
+            ))),
+        );
     }
 }
